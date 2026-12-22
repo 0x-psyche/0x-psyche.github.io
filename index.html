@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>0xPsyche Research — Quantitative Microstructure &amp; Deterministic Systems</title>
+  <meta name="description" content="Independent quantitative research and deterministic systems engineering lab focused on pure safe Rust L2 order-book simulation and point-in-time probabilistic forecasting." />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #12161c;
+      --border: #222934;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3fb950;
+      --link: #58a6ff;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+    .tag {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(63, 185, 80, 0.1);
+      border: 1px solid rgba(63, 185, 80, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 30px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 14px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 36px 0 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .card h3 {
+      font-size: 15px;
+      margin: 0 0 8px;
+    }
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .bench {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      font-family: var(--mono);
+      font-size: 13px;
+      overflow-x: auto;
+    }
+    .bench a, footer a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    .bench a:hover, footer a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+      font-family: var(--mono);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="tag">PURE SAFE RUST · DETERMINISTIC VERIFICATION</span>
+      <h1>0xPsyche Research</h1>
+      <p class="lead">
+        Independent quantitative research &amp; systems engineering laboratory building
+        sub-millisecond market microstructure simulators, leak-free point-in-time forecasting
+        evaluators, and deterministic execution engines.
+      </p>
+    </header>
+
+    <h2>Core Research Tracks</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Microstructure &amp; Queue Simulation</h3>
+        <p>Causal nanosecond L2/L3 order-book replay with explicit FIFO queue depletion, latency injection, and adverse-selection accounting across electronic and on-chain venues.</p>
+      </div>
+      <div class="card">
+        <h3>Point-in-Time Event Forecasting</h3>
+        <p>Strict pre-cutoff probability calibration evaluated via Brier and logarithmic proper scoring rules against live prediction market consensus.</p>
+      </div>
+      <div class="card">
+        <h3>Autonomous Rust Systems</h3>
+        <p>Zero-dependency <code>#![forbid(unsafe_code)]</code> infrastructure paired with bit-exact state-digest verifiers for closed-loop multi-agent optimization.</p>
+      </div>
+    </div>
+
+    <h2>Open Verification Harness</h2>
+    <div class="bench">
+      <div><strong><a href="https://github.com/0x-psyche/lob-forecast-bench">0x-psyche/lob-forecast-bench</a></strong> — MIT · Rust 2021 · 0 external crates</div>
+      <div style="color: var(--muted); margin-top: 6px;">
+        1,000,000 L2 causal events replayed in ~63.5 ms (15.7M events/s single-core) with strict lookahead traps &amp; Murphy Brier decomposition.
+      </div>
+    </div>
+
+    <footer>
+      <span>GitHub: <a href="https://github.com/0x-psyche">github.com/0x-psyche</a></span>
+      <span>Contact: <a href="mailto:research@0xpsyche.me">research@0xpsyche.me</a></span>
+    </footer>
+  </main>
+</body>
+</html>
